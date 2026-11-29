@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Conectar TikTok - SetupChollos</title><link rel="stylesheet" href="estilo.css"></head>
+<body><main>
+<img class="logo" src="logo.png" alt="Setup Chollos">
+<h1>Conectar TikTok con el bot</h1>
+<p class="sub" id="estado">Leyendo el código…</p>
+<code id="codigo">—</code>
+<div class="centro"><a class="boton" href="#" id="copiar">📋 Copiar</a></div>
+<p class="sub">Copia este código y mándaselo al bot de Telegram con: <b>/tiktok_codigo CÓDIGO</b><br>Caduca en unos minutos. No lo compartas con nadie más.</p>
+<script>
+  // Esta página no guarda ni envía nada: solo muestra el código que TikTok pone en la dirección.
+  const p = new URLSearchParams(location.search);
+  const code = p.get("code"), err = p.get("error");
+  const estado = document.getElementById("estado"), caja = document.getElementById("codigo");
+  if (code) { caja.textContent = code; estado.textContent = "✅ TikTok ha autorizado la app. Este es tu código:"; }
+  else if (err) { estado.textContent = "❌ TikTok devolvió un error: " + err; }
+  else { estado.textContent = "No hay ningún código en la dirección. Vuelve a iniciar sesión desde el bot."; }
+  document.getElementById("copiar").onclick = (e) => { e.preventDefault(); if (code) navigator.clipboard.writeText(code); };
+</script>
+</main></body></html>
