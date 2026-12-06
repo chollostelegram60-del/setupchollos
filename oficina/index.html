@@ -72,6 +72,7 @@
   <div class="pill">👥 <span id="txtSubs">–</span> suscriptores</div>
   <div class="pill" id="pillAct">🕒 <span id="txtAct">–</span></div>
   <div class="pill" id="pillPen" style="display:none;pointer-events:auto;cursor:pointer">📋 <span id="txtPen"></span></div>
+  <div class="pill" id="pillCam" style="pointer-events:auto;cursor:pointer">🎥 <span id="txtCam">Cámara en movimiento</span></div>
 </div>
 <div class="ayuda" id="ayuda">Toca una sala para usarla · arrastra para girar</div>
 <div class="tip" id="tip"></div>
@@ -158,15 +159,17 @@ const IX0 = -11, IX1 = ANCHO + 10, IY0 = -7, IY1 = RD + 16, IZ = 3.2;
 
 let DESPL = 0; // desplazamiento lateral cuando se abre el panel
 // Cámara: gira despacio alrededor del edificio (solo por delante). PHI = ángulo de vista (45° = el original)
-const PHI_BASE = Math.PI/4, PHI_AMPL = 15*Math.PI/180, PHI_PERIODO = 48; // ±15°, una vuelta completa cada 48 s
+const PHI_BASE = Math.PI/4, PHI_AMPL = 5*Math.PI/180, PHI_PERIODO = 70; // giro sutil: ±5°, ida y vuelta en 70 s
 let PHI = PHI_BASE, cosP = Math.cos(PHI), sinP = Math.sin(PHI);
-let girando = true, phiManual = null, ultimoToque = -1e9;
+let girando = true, phiManual = null, ultimoToque = -1e9, ZOOM = 1, BOB = 0;
+try { girando = localStorage.getItem('sc_camara') !== 'fija'; } catch(e){}
 const CXc = 12, CYc = 4.5; // centro del edificio (COLS*RW/2, RD/2)
 function P(x,y,z){
   const dx = x - CXc, dy = (y - CYc)*KY;
   const u = (dx*cosP - dy*sinP)*Math.SQRT2 + (CXc - CYc*KY);
   const v = (dx*sinP + dy*cosP)*Math.SQRT2 + (CXc + CYc*KY);
-  return [OX + DESPL + u * C30 * S, OY + v * S30 * S - z * S];
+  const sx = OX + DESPL + u * C30 * S, sy = OY + v * S30 * S - z * S;
+  return [W/2 + (sx - W/2)*ZOOM, H*0.55 + (sy - H*0.55)*ZOOM + BOB];
 }
 function ponerPhi(a){ PHI = a; cosP = Math.cos(a); sinP = Math.sin(a); }
 
@@ -207,15 +210,15 @@ function sombra(hex, f){ // f<1 oscurece, f>1 aclara
   return `rgb(${m(r)},${m(g)},${m(b)})`;
 }
 function rgba(hex, a){ const [r,g,b] = rgb(hex); return `rgba(${r},${g},${b},${a})`; }
-const BORDE = "rgba(8,10,25,.35)";
+const BORDE = "rgba(8,10,25,.28)";
 function caja(x,y,z,w,d,h,col,o={}){ // caras visibles: arriba, delante (y+d), lado (x+w)
   const t = [P(x,y,z+h),P(x+w,y,z+h),P(x+w,y+d,z+h),P(x,y+d,z+h)];
   const f = [P(x,y+d,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x,y+d,z+h)];
   const l = [P(x+w,y,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x+w,y,z+h)];
   const b = o.borde === false ? null : BORDE;
-  poly(f, sombra(col, o.f ?? 0.78), b, 0.6);
-  poly(l, sombra(col, o.l ?? 0.6), b, 0.6);
-  poly(t, o.arriba || sombra(col, 1.0), b, 0.6);
+  poly(f, sombra(col, o.f ?? 0.78), b, 1);
+  poly(l, sombra(col, o.l ?? 0.6), b, 1);
+  poly(t, o.arriba || sombra(col, 1.0), b, 1);
 }
 function planoY(x,y,z,w,h,fill,stroke){ // plano vertical en y (mira hacia el espectador-izquierda)
   poly([P(x,y,z),P(x+w,y,z),P(x+w,y,z+h),P(x,y,z+h)], fill, stroke, 1);
@@ -820,9 +823,12 @@ function vineta(){
 function dibujar(ms){
   const t = ms/1000;
   // cámara: giro automático suave; si el usuario arrastra, manda él y a los 8 s vuelve el giro
-  const auto = PHI_BASE + Math.sin(t*2*Math.PI/PHI_PERIODO)*PHI_AMPL;
+  const auto = girando ? PHI_BASE + Math.sin(t*2*Math.PI/PHI_PERIODO)*PHI_AMPL : PHI_BASE;
   if (phiManual !== null){ ponerPhi(phiManual); if (t*1000 - ultimoToque > 8000){ phiManual = null; } }
-  else ponerPhi(PHI + (auto - PHI)*0.03);
+  else ponerPhi(PHI + (auto - PHI)*0.02);
+  // movimiento de "dron": acercamiento y flotación muy suaves (todo se mueve junto, sin deformarse)
+  ZOOM = girando ? 1 + Math.sin(t*2*Math.PI/40)*0.025 : 1;
+  BOB = girando ? Math.sin(t*2*Math.PI/26)*Math.min(W,H)*0.006 : 0;
   const objetivo = (seleccion && W >= 700) ? -Math.min(200, W*0.14) : 0;
   DESPL += (objetivo - DESPL) * 0.12;
   cx.clearRect(0,0,W,H);
@@ -968,6 +974,9 @@ async function cargar(){
   if (seleccion){ const s = SALAS.find(x=>x.id===seleccion); if (s) document.getElementById("pCuerpo").innerHTML = cuerpo(s); }
 }
 
+function camTxt(){ document.getElementById("txtCam").textContent = girando ? "Cámara en movimiento" : "Cámara fija"; }
+document.getElementById("pillCam").onclick = () => { girando = !girando; camTxt(); try { localStorage.setItem("sc_camara", girando ? "auto" : "fija"); } catch(e){} };
+camTxt();
 ajustar(); cargar(); setInterval(cargar, 5*60*1000);
 requestAnimationFrame(dibujar);
 </script>
