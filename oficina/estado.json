@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:04+01:00",
+ "actualizado": "2026-12-06T14:07+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -13,19 +13,19 @@
  },
  "buscador": {
   "propuestas_hoy": 0,
-  "interesan_hoy": 1,
+  "interesan_hoy": 2,
   "ultima_busqueda": ""
  },
  "laboratorio": {
-  "analizadas_hoy": 8,
+  "analizadas_hoy": 10,
   "entra": 0,
   "dudosa": 3,
-  "fuera": 5
+  "fuera": 7
  },
  "redaccion": {
   "borradores": 2,
   "guardadas": 0,
-  "cola": 0
+  "cola": 1
  },
  "estudio": {
   "tiktok_conectado": true,
