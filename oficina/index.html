@@ -71,6 +71,7 @@
   <div class="pill"><span class="dot" id="dotSrv"></span><span id="txtSrv">Servidor…</span></div>
   <div class="pill">👥 <span id="txtSubs">–</span> suscriptores</div>
   <div class="pill" id="pillAct">🕒 <span id="txtAct">–</span></div>
+  <div class="pill" id="pillPen" style="display:none;pointer-events:auto;cursor:pointer">📋 <span id="txtPen"></span></div>
 </div>
 <div class="ayuda" id="ayuda">Toca una sala para ver qué hace y usarla</div>
 <div class="tip" id="tip"></div>
@@ -104,7 +105,9 @@ const DEMO = {
   estudio: { tiktok_conectado: true, carruseles_semana: 4,
     proximos: [{ dia: "lun 7/12", ofertas: 5, estado: "en borradores" }, { dia: "mar 8/12", ofertas: 5, estado: "en borradores" }] },
   jefe: { ofertas_semana: 21, subs_semana: 5, hito_siguiente: 50 },
-  gamer: { juegos_gratis: ["Mafia Hotel · Epic Games"], encuesta: "domingo 16:30", top: "domingo 21:00" }
+  gamer: { juegos_gratis: ["Mafia Hotel · Epic Games"], encuesta: "domingo 16:30", top: "domingo 21:00" },
+  pendientes: ["📲 Hoy toca publicar el TikTok a las 20:00 (está en tus borradores; ponle sonido).",
+               "🛒 Tienes 4 oferta(s) guardadas: faltan 1 para el próximo TikTok."]
 };
 let D = DEMO;
 
@@ -872,10 +875,12 @@ function cuerpo(s){
     case "jefe": {
       let gan = ""; try { gan = localStorage.getItem("sc_ganancias") || ""; } catch(e){}
       const subs = D.canal.suscriptores, hito = D.jefe.hito_siguiente;
+      const pen = D.pendientes || [];
+      h += `<h4>📋 Pendientes de hoy</h4>` + (pen.length ? `<ul class="lista">${pen.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : `<div class="que">✅ Todo al día.</div>`);
       h += `<div class="stats">${stat(D.jefe.ofertas_semana,"Ofertas esta semana")}${stat("+"+D.jefe.subs_semana,"Suscriptores semana")}${stat(hito,"Próximo hito")}${stat(hito?Math.max(0,hito-subs):"–","Faltan")}</div>`;
       h += `<h4>Ganancias de Amazon este mes</h4><div class="campo"><input id="gan" inputmode="decimal" placeholder="0,00 €" value="${esc(gan)}"><button id="guardarGan">Guardar</button></div>`;
       h += `<div class="que" style="font-size:12px">Solo se guarda en este navegador. Míralas en el panel de Amazon Afiliados.</div>`;
-      h += `<h4>Acciones</h4><div class="btns">${boton("📈","Resumen semanal","resumen")}<a class="btn" href="https://afiliados.amazon.es/home" target="_blank" rel="noopener">💶 Panel de Amazon Afiliados</a></div>`; break;
+      h += `<h4>Acciones</h4><div class="btns">${boton("📋","Ver pendientes en Telegram","pendientes")}${boton("📈","Resumen semanal","resumen")}<a class="btn" href="https://afiliados.amazon.es/home" target="_blank" rel="noopener">💶 Panel de Amazon Afiliados</a></div>`; break;
     }
     case "gamer": {
       const j = D.gamer.juegos_gratis || [];
@@ -907,6 +912,9 @@ function hud(){
   document.getElementById("txtSrv").textContent = on ? "Servidor encendido" : `Servidor apagado · vuelve ${D.servidor.enciende}`;
   document.getElementById("txtSubs").textContent = D.canal.suscriptores;
   const act = document.getElementById("txtAct");
+  const pen = (D.pendientes || []).length, pp = document.getElementById("pillPen");
+  pp.style.display = pen ? "flex" : "none"; document.getElementById("txtPen").textContent = `${pen} pendiente${pen===1?"":"s"}`;
+  pp.onclick = () => abrir(SALAS.find(x => x.id === "jefe"));
   if (D.demo){ act.textContent = "Datos de ejemplo"; act.className = "demo"; }
   else { act.textContent = "Actualizado " + horaDe(D.actualizado); act.className = ""; }
 }
