@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:59+01:00",
+ "actualizado": "2026-12-06T16:29+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,14 +7,14 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 5,
-  "programadas": 5,
-  "publicadas_semana": 10
+  "publicadas_hoy": 6,
+  "programadas": 4,
+  "publicadas_semana": 11
  },
  "buscador": {
-  "propuestas_hoy": 4,
+  "propuestas_hoy": 5,
   "interesan_hoy": 7,
-  "ultima_busqueda": "15:38"
+  "ultima_busqueda": "16:08"
  },
  "laboratorio": {
   "analizadas_hoy": 14,
@@ -33,13 +33,13 @@
   "proximos": [
    {
     "dia": "dom 6/12",
-    "ofertas": 5,
+    "ofertas": 4,
     "estado": "TikTok + canal"
    }
   ]
  },
  "jefe": {
-  "ofertas_semana": 10,
+  "ofertas_semana": 11,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
@@ -259,7 +259,7 @@
   {
    "fecha": "2026-12-06",
    "subs": 2,
-   "publicadas": 5,
+   "publicadas": 6,
    "analizadas": 14,
    "carruseles": 1
   }
