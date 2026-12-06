@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:59+01:00",
+ "actualizado": "2026-12-06T15:29+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -9,12 +9,12 @@
   "suscriptores": 2,
   "publicadas_hoy": 5,
   "programadas": 5,
-  "publicadas_semana": 11
+  "publicadas_semana": 10
  },
  "buscador": {
-  "propuestas_hoy": 1,
+  "propuestas_hoy": 2,
   "interesan_hoy": 2,
-  "ultima_busqueda": "14:38"
+  "ultima_busqueda": "15:08"
  },
  "laboratorio": {
   "analizadas_hoy": 10,
@@ -39,7 +39,7 @@
   ]
  },
  "jefe": {
-  "ofertas_semana": 11,
+  "ofertas_semana": 10,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
