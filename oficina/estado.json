@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:34+01:00",
+ "actualizado": "2026-12-06T22:04+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,14 +7,14 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 9,
-  "programadas": 1,
-  "publicadas_semana": 10
+  "publicadas_hoy": 10,
+  "programadas": 0,
+  "publicadas_semana": 11
  },
  "buscador": {
-  "propuestas_hoy": 19,
+  "propuestas_hoy": 20,
   "interesan_hoy": 12,
-  "ultima_busqueda": "21:12"
+  "ultima_busqueda": "21:42"
  },
  "laboratorio": {
   "analizadas_hoy": 17,
@@ -30,16 +30,10 @@
  "estudio": {
   "tiktok_conectado": true,
   "carruseles_semana": 2,
-  "proximos": [
-   {
-    "dia": "dom 6/12",
-    "ofertas": 1,
-    "estado": "TikTok + canal"
-   }
-  ]
+  "proximos": []
  },
  "jefe": {
-  "ofertas_semana": 10,
+  "ofertas_semana": 11,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
@@ -261,7 +255,7 @@
   {
    "fecha": "2026-12-06",
    "subs": 2,
-   "publicadas": 9,
+   "publicadas": 10,
    "analizadas": 17,
    "carruseles": 1
   }
