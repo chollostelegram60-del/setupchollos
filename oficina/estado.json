@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:22+01:00",
+ "actualizado": "2026-12-06T14:29+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -45,5 +45,223 @@
  },
  "gamer": {
   "juegos_gratis": []
- }
+ },
+ "pendientes": [
+  "📲 Hoy toca publicar el TikTok a las 20:00 (está en tus borradores; ponle sonido).",
+  "✍️ 2 borrador(es) sin decidir (publicar, guardar o descartar).",
+  "🛒 No hay TikTok preparado para mañana: busca 5 ofertas (/buscar).",
+  "⏳ 17 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
+ ],
+ "historial": [
+  {
+   "fecha": "2026-11-07",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-08",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-09",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-10",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-11",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-12",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-13",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-14",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-15",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-16",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-17",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-18",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-19",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-20",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-21",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-22",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-23",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-24",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-25",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-26",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-27",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-28",
+   "subs": null,
+   "publicadas": 6,
+   "analizadas": 12,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-29",
+   "subs": 2,
+   "publicadas": 15,
+   "analizadas": 29,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "subs": 2,
+   "publicadas": 1,
+   "analizadas": 0,
+   "carruseles": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-02",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-03",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-04",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-05",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-06",
+   "subs": 2,
+   "publicadas": 5,
+   "analizadas": 10,
+   "carruseles": 1
+  }
+ ]
 }
