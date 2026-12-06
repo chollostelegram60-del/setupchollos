@@ -1,0 +1,49 @@
+{
+ "actualizado": "2026-12-06T14:04+01:00",
+ "servidor": {
+  "encendido": true,
+  "enciende": "15:45",
+  "apaga": "23:00"
+ },
+ "canal": {
+  "suscriptores": 2,
+  "publicadas_hoy": 4,
+  "programadas": 5,
+  "publicadas_semana": 15
+ },
+ "buscador": {
+  "propuestas_hoy": 0,
+  "interesan_hoy": 1,
+  "ultima_busqueda": ""
+ },
+ "laboratorio": {
+  "analizadas_hoy": 8,
+  "entra": 0,
+  "dudosa": 3,
+  "fuera": 5
+ },
+ "redaccion": {
+  "borradores": 2,
+  "guardadas": 0,
+  "cola": 0
+ },
+ "estudio": {
+  "tiktok_conectado": true,
+  "carruseles_semana": 2,
+  "proximos": [
+   {
+    "dia": "dom 6/12",
+    "ofertas": 5,
+    "estado": "TikTok + canal"
+   }
+  ]
+ },
+ "jefe": {
+  "ofertas_semana": 15,
+  "subs_semana": 0,
+  "hito_siguiente": 25
+ },
+ "gamer": {
+  "juegos_gratis": []
+ }
+}
