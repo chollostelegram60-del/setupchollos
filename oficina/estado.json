@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:58+01:00",
+ "actualizado": "2026-12-06T19:03+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,9 +7,9 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 7,
-  "programadas": 3,
-  "publicadas_semana": 11
+  "publicadas_hoy": 8,
+  "programadas": 2,
+  "publicadas_semana": 12
  },
  "buscador": {
   "propuestas_hoy": 13,
@@ -33,13 +33,13 @@
   "proximos": [
    {
     "dia": "dom 6/12",
-    "ofertas": 3,
+    "ofertas": 2,
     "estado": "TikTok + canal"
    }
   ]
  },
  "jefe": {
-  "ofertas_semana": 11,
+  "ofertas_semana": 12,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
@@ -261,7 +261,7 @@
   {
    "fecha": "2026-12-06",
    "subs": 2,
-   "publicadas": 7,
+   "publicadas": 8,
    "analizadas": 17,
    "carruseles": 1
   }
