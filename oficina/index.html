@@ -12,7 +12,16 @@
   *{box-sizing:border-box}
   html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);
     font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
-  canvas{display:block;width:100vw;height:100vh;cursor:default;touch-action:pan-y}
+  canvas{display:block;width:100vw;height:100vh;cursor:default;touch-action:pan-y;transform-origin:50% 55%;will-change:transform}
+  canvas.dron{animation:dron 40s ease-in-out infinite}
+  @keyframes dron{
+    0%{transform:translate3d(0,0,0) scale(1)}
+    25%{transform:translate3d(-1.2%,0.6%,0) scale(1.03)}
+    50%{transform:translate3d(0,1%,0) scale(1.055)}
+    75%{transform:translate3d(1.2%,0.6%,0) scale(1.03)}
+    100%{transform:translate3d(0,0,0) scale(1)}
+  }
+  @media (prefers-reduced-motion: reduce){ canvas.dron{animation:none} }
   .hud{position:fixed;top:12px;left:12px;right:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
   .marca{font-weight:800;letter-spacing:.5px;font-size:15px;background:rgba(20,26,46,.85);
     border:1px solid #2a3560;border-radius:12px;padding:8px 12px;backdrop-filter:blur(6px)}
@@ -823,12 +832,11 @@ function vineta(){
 function dibujar(ms){
   const t = ms/1000;
   // cámara: giro automático suave; si el usuario arrastra, manda él y a los 8 s vuelve el giro
-  const auto = girando ? PHI_BASE + Math.sin(t*2*Math.PI/PHI_PERIODO)*PHI_AMPL : PHI_BASE;
+  const auto = PHI_BASE; // la cámara automática ya no gira el dibujo (eso hacía temblar los píxeles)
   if (phiManual !== null){ ponerPhi(phiManual); if (t*1000 - ultimoToque > 8000){ phiManual = null; } }
   else ponerPhi(PHI + (auto - PHI)*0.02);
   // movimiento de "dron": acercamiento y flotación muy suaves (todo se mueve junto, sin deformarse)
-  ZOOM = girando ? 1 + Math.sin(t*2*Math.PI/40)*0.025 : 1;
-  BOB = girando ? Math.sin(t*2*Math.PI/26)*Math.min(W,H)*0.006 : 0;
+  ZOOM = 1; BOB = 0;
   const objetivo = (seleccion && W >= 700) ? -Math.min(200, W*0.14) : 0;
   DESPL += (objetivo - DESPL) * 0.12;
   cx.clearRect(0,0,W,H);
@@ -848,7 +856,9 @@ function dibujar(ms){
 
 /* ---------- Interacción ---------- */
 const tip = document.getElementById("tip");
-function salaEn(x,y){
+function aCanvas(x,y){ const r = cv.getBoundingClientRect(); return [(x - r.left) * W / r.width, (y - r.top) * H / r.height]; }
+function salaEn(cx0,cy0){
+  const [x,y] = aCanvas(cx0,cy0);
   for (const s of SALAS){ const e = s._etiqueta; if (e && x>=e[0] && x<=e[0]+e[2] && y>=e[1] && y<=e[1]+e[3]) return s; }
   for (let i=hulls.length-1;i>=0;i--) if (dentro([x,y], hulls[i][1])) return hulls[i][0]; return null; }
 let arrastre = null;
@@ -974,7 +984,7 @@ async function cargar(){
   if (seleccion){ const s = SALAS.find(x=>x.id===seleccion); if (s) document.getElementById("pCuerpo").innerHTML = cuerpo(s); }
 }
 
-function camTxt(){ document.getElementById("txtCam").textContent = girando ? "Cámara en movimiento" : "Cámara fija"; }
+function camTxt(){ document.getElementById("txtCam").textContent = girando ? "Cámara en movimiento" : "Cámara fija"; cv.classList.toggle("dron", girando); }
 document.getElementById("pillCam").onclick = () => { girando = !girando; camTxt(); try { localStorage.setItem("sc_camara", girando ? "auto" : "fija"); } catch(e){} };
 camTxt();
 ajustar(); cargar(); setInterval(cargar, 5*60*1000);
