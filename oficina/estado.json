@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T15:52+01:00",
+ "actualizado": "2026-12-07T16:22+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,33 +7,44 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 0,
-  "programadas": 0,
-  "publicadas_semana": 11
+  "publicadas_hoy": 1,
+  "programadas": 6,
+  "publicadas_semana": 12
  },
  "buscador": {
-  "propuestas_hoy": 0,
-  "interesan_hoy": 0,
-  "ultima_busqueda": "21:42"
+  "propuestas_hoy": 8,
+  "interesan_hoy": 4,
+  "ultima_busqueda": "16:01"
  },
  "laboratorio": {
-  "analizadas_hoy": 0,
+  "analizadas_hoy": 4,
   "entra": 0,
   "dudosa": 0,
-  "fuera": 0
+  "fuera": 4
  },
  "redaccion": {
   "borradores": 2,
-  "guardadas": 5,
+  "guardadas": 0,
   "cola": 0
  },
  "estudio": {
   "tiktok_conectado": true,
-  "carruseles_semana": 2,
-  "proximos": []
+  "carruseles_semana": 4,
+  "proximos": [
+   {
+    "dia": "lun 7/12",
+    "ofertas": 2,
+    "estado": "TikTok + canal"
+   },
+   {
+    "dia": "mar 8/12",
+    "ofertas": 4,
+    "estado": "TikTok + canal"
+   }
+  ]
  },
  "jefe": {
-  "ofertas_semana": 11,
+  "ofertas_semana": 12,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
@@ -43,8 +54,8 @@
   ]
  },
  "pendientes": [
+  "📲 Hoy toca publicar el TikTok a las 20:00 (está en tus borradores; ponle sonido).",
   "✍️ 2 borrador(es) sin decidir (publicar, guardar o descartar).",
-  "🎞️ Tienes 5 ofertas guardadas: crea el carrusel con /carrusel.",
   "⏳ 17 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
  ],
  "historial": [
@@ -254,9 +265,9 @@
   {
    "fecha": "2026-12-07",
    "subs": 2,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
+   "publicadas": 1,
+   "analizadas": 4,
+   "carruseles": 2
   }
  ]
 }
