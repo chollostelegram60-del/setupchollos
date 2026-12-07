@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T19:22+01:00",
+ "actualizado": "2026-12-07T19:52+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -9,12 +9,12 @@
   "suscriptores": 2,
   "publicadas_hoy": 2,
   "programadas": 5,
-  "publicadas_semana": 13
+  "publicadas_semana": 12
  },
  "buscador": {
-  "propuestas_hoy": 26,
+  "propuestas_hoy": 29,
   "interesan_hoy": 4,
-  "ultima_busqueda": "19:01"
+  "ultima_busqueda": "19:31"
  },
  "laboratorio": {
   "analizadas_hoy": 4,
@@ -29,7 +29,7 @@
  },
  "estudio": {
   "tiktok_conectado": true,
-  "carruseles_semana": 4,
+  "carruseles_semana": 3,
   "proximos": [
    {
     "dia": "lun 7/12",
@@ -44,7 +44,7 @@
   ]
  },
  "jefe": {
-  "ofertas_semana": 13,
+  "ofertas_semana": 12,
   "subs_semana": 0,
   "hito_siguiente": 25
  },
