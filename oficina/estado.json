@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T22:52+01:00",
+ "actualizado": "2026-12-07T23:22+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -13,18 +13,18 @@
  },
  "buscador": {
   "propuestas_hoy": 39,
-  "interesan_hoy": 6,
+  "interesan_hoy": 15,
   "ultima_busqueda": "21:31"
  },
  "laboratorio": {
-  "analizadas_hoy": 6,
+  "analizadas_hoy": 10,
   "entra": 0,
   "dudosa": 0,
-  "fuera": 6
+  "fuera": 10
  },
  "redaccion": {
   "borradores": 2,
-  "guardadas": 2,
+  "guardadas": 4,
   "cola": 0
  },
  "estudio": {
@@ -261,7 +261,7 @@
    "fecha": "2026-12-07",
    "subs": 2,
    "publicadas": 3,
-   "analizadas": 6,
+   "analizadas": 10,
    "carruseles": 2
   }
  ]
