@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T16:22+01:00",
+ "actualizado": "2026-12-07T16:52+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -12,9 +12,9 @@
   "publicadas_semana": 12
  },
  "buscador": {
-  "propuestas_hoy": 8,
+  "propuestas_hoy": 11,
   "interesan_hoy": 4,
-  "ultima_busqueda": "16:01"
+  "ultima_busqueda": "16:31"
  },
  "laboratorio": {
   "analizadas_hoy": 4,
