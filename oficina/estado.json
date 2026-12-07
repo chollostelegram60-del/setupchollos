@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:04+01:00",
+ "actualizado": "2026-12-07T15:52+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,20 +7,20 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 10,
+  "publicadas_hoy": 0,
   "programadas": 0,
   "publicadas_semana": 11
  },
  "buscador": {
-  "propuestas_hoy": 20,
-  "interesan_hoy": 12,
+  "propuestas_hoy": 0,
+  "interesan_hoy": 0,
   "ultima_busqueda": "21:42"
  },
  "laboratorio": {
-  "analizadas_hoy": 17,
+  "analizadas_hoy": 0,
   "entra": 0,
-  "dudosa": 3,
-  "fuera": 14
+  "dudosa": 0,
+  "fuera": 0
  },
  "redaccion": {
   "borradores": 2,
@@ -43,19 +43,11 @@
   ]
  },
  "pendientes": [
-  "📲 Hoy toca publicar el TikTok a las 20:00 (está en tus borradores; ponle sonido).",
   "✍️ 2 borrador(es) sin decidir (publicar, guardar o descartar).",
   "🎞️ Tienes 5 ofertas guardadas: crea el carrusel con /carrusel.",
   "⏳ 17 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
  ],
  "historial": [
-  {
-   "fecha": "2026-11-07",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
   {
    "fecha": "2026-11-08",
    "subs": null,
@@ -258,6 +250,13 @@
    "publicadas": 10,
    "analizadas": 17,
    "carruseles": 1
+  },
+  {
+   "fecha": "2026-12-07",
+   "subs": 2,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
   }
  ]
 }
