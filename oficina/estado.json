@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:18+01:00",
+ "actualizado": "2026-12-12T12:48+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -8,29 +8,40 @@
  "canal": {
   "suscriptores": 2,
   "publicadas_hoy": 0,
-  "programadas": 0,
+  "programadas": 8,
   "publicadas_semana": 13
  },
  "buscador": {
-  "propuestas_hoy": 0,
-  "interesan_hoy": 0,
-  "ultima_busqueda": "21:31"
+  "propuestas_hoy": 8,
+  "interesan_hoy": 1,
+  "ultima_busqueda": "12:26"
  },
  "laboratorio": {
-  "analizadas_hoy": 0,
+  "analizadas_hoy": 1,
   "entra": 0,
   "dudosa": 0,
-  "fuera": 0
+  "fuera": 1
  },
  "redaccion": {
   "borradores": 2,
-  "guardadas": 4,
+  "guardadas": 0,
   "cola": 0
  },
  "estudio": {
   "tiktok_conectado": true,
-  "carruseles_semana": 3,
-  "proximos": []
+  "carruseles_semana": 5,
+  "proximos": [
+   {
+    "dia": "sáb 12/12",
+    "ofertas": 4,
+    "estado": "TikTok + canal"
+   },
+   {
+    "dia": "dom 13/12",
+    "ofertas": 4,
+    "estado": "TikTok + canal"
+   }
+  ]
  },
  "jefe": {
   "ofertas_semana": 13,
@@ -41,9 +52,8 @@
   "juegos_gratis": []
  },
  "pendientes": [
-  "⚠️ 4 oferta(s) retrasadas esperando que decidas qué hacer.",
+  "📲 Hoy toca publicar el TikTok a las 18:00 (está en tus borradores; ponle sonido).",
   "✍️ 2 borrador(es) sin decidir (publicar, guardar o descartar).",
-  "🛒 Tienes 4 oferta(s) guardadas: faltan 1 para el próximo TikTok.",
   "⏳ 30 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
  ],
  "historial": [
@@ -254,8 +264,8 @@
    "fecha": "2026-12-12",
    "subs": 2,
    "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
+   "analizadas": 1,
+   "carruseles": 2
   }
  ]
 }
