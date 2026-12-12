@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:52+01:00",
+ "actualizado": "2026-12-12T12:18+01:00",
  "servidor": {
   "encendido": true,
   "enciende": "15:45",
@@ -7,20 +7,20 @@
  },
  "canal": {
   "suscriptores": 2,
-  "publicadas_hoy": 3,
-  "programadas": 4,
+  "publicadas_hoy": 0,
+  "programadas": 0,
   "publicadas_semana": 13
  },
  "buscador": {
-  "propuestas_hoy": 39,
-  "interesan_hoy": 15,
+  "propuestas_hoy": 0,
+  "interesan_hoy": 0,
   "ultima_busqueda": "21:31"
  },
  "laboratorio": {
-  "analizadas_hoy": 10,
+  "analizadas_hoy": 0,
   "entra": 0,
   "dudosa": 0,
-  "fuera": 10
+  "fuera": 0
  },
  "redaccion": {
   "borradores": 2,
@@ -30,13 +30,7 @@
  "estudio": {
   "tiktok_conectado": true,
   "carruseles_semana": 3,
-  "proximos": [
-   {
-    "dia": "mar 8/12",
-    "ofertas": 4,
-    "estado": "TikTok + canal"
-   }
-  ]
+  "proximos": []
  },
  "jefe": {
   "ofertas_semana": 13,
@@ -44,51 +38,15 @@
   "hito_siguiente": 25
  },
  "gamer": {
-  "juegos_gratis": [
-   "Strange Antiquities"
-  ]
+  "juegos_gratis": []
  },
  "pendientes": [
-  "📲 Hoy toca publicar el TikTok a las 20:00 (está en tus borradores; ponle sonido).",
+  "⚠️ 4 oferta(s) retrasadas esperando que decidas qué hacer.",
   "✍️ 2 borrador(es) sin decidir (publicar, guardar o descartar).",
-  "⏳ 17 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
+  "🛒 Tienes 4 oferta(s) guardadas: faltan 1 para el próximo TikTok.",
+  "⏳ 30 oferta(s) publicadas hace más de 3 días: márcalas como agotadas si ya no están (/publicadas) o recicla alguna (/reciclar)."
  ],
  "historial": [
-  {
-   "fecha": "2026-11-08",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
-  {
-   "fecha": "2026-11-09",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
-  {
-   "fecha": "2026-11-10",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
-  {
-   "fecha": "2026-11-11",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
-  {
-   "fecha": "2026-11-12",
-   "subs": null,
-   "publicadas": 0,
-   "analizadas": 0,
-   "carruseles": 0
-  },
   {
    "fecha": "2026-11-13",
    "subs": null,
@@ -263,6 +221,41 @@
    "publicadas": 3,
    "analizadas": 10,
    "carruseles": 2
+  },
+  {
+   "fecha": "2026-12-08",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "subs": null,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "subs": 2,
+   "publicadas": 0,
+   "analizadas": 0,
+   "carruseles": 0
   }
  ]
 }
